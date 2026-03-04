@@ -1,17 +1,31 @@
-# FreshCart | E-Commerce | Store
+# Freshcart
 
-## Packges
+## 📌 Overview
 
-[1] Design => Tailwind CSS
-[2] icons => FontAwesome
-[3] Routing => React Router
-[4] API => Axios
-[5] Working with forms => Formik
-[6] Validation => Yup
-[7] Fonts => Font Source
+This project is a modern, responsive web application built using **React** and **Tailwind CSS**, focusing on performance, scalability, and delivering a smooth user experience.
 
-## Variables
+The project follows best practices such as component-based architecture, efficient data handling, form validation, and clean UI interactions.
 
-## Folder Structure
+## 🚀 Features
 
-## Routing
+- Responsive design for all screen sizes  
+- Component-based architecture  
+- Client-side routing using React Router  
+- Server state management using TanStack React Query  
+- API communication using Axios  
+- User notifications using SweetAlert2 and React Toastify  
+- Interactive UI elements including animations and sliders  
+- Image gallery support using Swiper and React Image Gallery  
+
+## 🛠️ Technologies Used
+
+### Frontend
+- React.js  
+- Tailwind CSS  
+- React Router  
+- TanStack React Query  
+- Axios  
+- SweetAlert2  
+- React Toastify  
+- Swiper  
+- React Image Gallery  
